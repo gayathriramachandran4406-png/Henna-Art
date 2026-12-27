@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENNA ART</title>
+    <link rel="icon" type="image/png" href="image/Elegant%20Olive%20Henna%20Art%20Logo%20(1).png?v=2">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<style>
+:root {
+    --olive: #576B30;
+    --cream: #FFFCCF;
+    --dark: #30391d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #fffef2;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--olive);
+    color: var(--cream);
+    padding: 7px 0;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--cream);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(87,107,48,.2);
+}
+
+.navbar-brand img {
+    width: 165px;
+    height: 85px;
+    object-fit: contain;
+}
+
+
+.navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: 16px;
+    padding: 10px 12px !important;
+    font-weight: 600;
+    margin: 0 5px;
+    transition: .3s;
+    white-space: nowrap;
+}
+html {
+    overflow-y: scroll;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--olive);
+}
+
+.nav-book {
+    background: var(--olive);
+    color: white;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: var(--dark);
+    color: white;
+}
+
+/* SERVICES DROPDOWN */
+
+.navbar .dropdown-menu {
+    background: #FFFCCF;
+    border: 1px solid rgba(87,107,48,.2);
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 8px 20px rgba(48,57,29,.12);
+}
+
+.navbar .dropdown-item {
+    color: #30391d;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.navbar .dropdown-item:hover {
+    background: #576B30;
+    color: #FFFCCF;
+}
+
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+
+/* FOOTER */
+/* FOOTER FIX */
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+}
+
+footer {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 35px 0 15px !important;
+    background: #30391d !important;
+    color: #FFFCCF !important;
+    opacity: 1 !important;
+    box-sizing: border-box;
+}
+
+footer p,
+footer i,
+footer span {
+    color: #FFFCCF !important;
+    text-align: center;
+    opacity: 1 !important;
+}
+
+/* REMOVE EXTRA BOTTOM SPACE */
+
+footer:last-child {
+    margin-bottom: 0 !important;
+}
+
+
+@media(max-width: 1000px) {
+
+    .navbar-brand img {
+        width: 120px;
+        height: 65px;
+    }
+    .top-bar span{
+         font-size: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .navbar-toggler {
+    border: 1px solid #FFFCCF !important;
+    padding: 7px 10px;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23576B30' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+    .nav-book {
+        margin-top: 10px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container d-flex justify-content-between">
+        <span>Elevate tradition with our exquisite Mehendi designs</span>
+        <span><i class="bi bi-telephone"></i> +91 12345 67890</span>
+    </div>
+</div>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid px-lg-5">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="image/Elegant Olive Henna Art Logo (1).png" alt="Henna Art Logo">
+        </a>
+
+        <button class="navbar-toggler shadow-none"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#mainNavbar"
+    aria-controls="mainNavbar"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+</button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link " href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link " href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="designs.html">Designs</a>
+                </li>
+
+                
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="service.html"
+       id="servicesDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        Services
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+
+
+        <li>
+            <a class="dropdown-item" href="service-areas.html">
+                Service Areas
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="pricing.html">
+                Pricing
+            </a>
+        </li>
+
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-book ms-lg-3 active">
+                Book Now <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</nav>
+<style>
+    .booking {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 24px;
+    }
+
+    h1, h2 { font-family: Georgia, serif; }
+    h1 { text-align: center; font-size: 38px; }
+    .tabs { display: flex; gap: 12px; margin: 24px 0; }
+
+    button {
+      cursor: pointer;
+      border: 1px solid #59633b;
+      border-radius: 10px;
+      padding: 13px 18px;
+      font-size: 16px;
+    }
+
+    .tabs button {
+      flex: 1;
+      background: transparent;
+      color: #394328;
+    }
+
+    .tabs button.active, .submit {
+      background: #59633b;
+      color: white;
+    }
+
+    .panel {
+      background: #fffdf7;
+      border: 1px solid #ddd4bf;
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .design-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 14px;
+      background: #f1eadb;
+      border-radius: 14px;
+    }
+
+    .design-card img {
+      width: 130px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cfc6b3;
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    .total {
+      display: flex;
+      justify-content: space-between;
+      margin: 22px 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .function-date {
+    margin-top: 20px;
+}
+
+.function-date input {
+    cursor: pointer;
+}
+
+    .submit { width: 100%; margin-top: 16px; }
+    .submit:disabled { opacity: .65; cursor: wait; }
+    #status { line-height: 1.6; }
+    #preview { max-width: 220px; margin-top: 14px; border-radius: 10px; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 1000px) {
+      .booking { margin: 12px auto; padding: 14px; }
+      .panel { padding: 16px; }
+      .design-card img { width: 95px; height: 125px; }
+      .tabs button { font-size: 14px; padding: 10px; }
+    }
+  </style>
+  <main class="booking">
+    <h1>Book Your Mehndi</h1>
+
+    <div class="tabs">
+      <button type="button" id="designTab">Selected Design</button>
+      <button type="button" id="customTab">Customize Design</button>
+    </div>
+
+   
+<form id="bookingForm" class="panel">
+    <input type="hidden" name="booking_type"  id="bookingType">
+    <input type="hidden"  name="selected_design"  id="designName">
+    <input type="hidden"  name="total_amount"  id="amount">
+    <input type="hidden" name="_subject" value="New Henna Art Booking">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none">
+
+      
+<section id="selectedSection">
+    <div class="design-card">
+        <img id="designImage" src="" alt="Selected Mehndi Design">
+
+        <div>
+            <h2 id="selectedName"></h2>
+            <p id="selectedPrice"></p>
+        </div>
+    </div>
+</section>
+
+<section id="customSection" hidden>
+    <label for="photoLink">Paste Design Image Link</label>
+    <input type="url" id="photoLink" name="photo_link"
+           placeholder="https://...">
+</section>
+
+       
+<div class="function-date">
+    <label for="functionDate">Function Date</label>
+    <input type="date" id="functionDate"
+           name="function_date" required>
+</div>
+
+      <label for="customer">Full Name</label>
+      <input id="customer" name="name" required
+             placeholder="Enter your full name">
+
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="Phone" type="tel" required
+             pattern="[0-9+ ()-]{10,15}"
+             placeholder="Enter your phone number">
+
+      <label for="address">Address</label>
+      <textarea id="address" name="Address" rows="3" required
+                placeholder="Enter your full address"></textarea>
+
+      <div class="total" id="totalRow">
+        <span>Total Amount</span>
+        <span id="totalPrice"></span>
+      </div>
+
+      <button type="submit" class="submit" id="submitBtn">
+        Book Now
+      </button>
+
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+emailjs.init({
+    publicKey: "1sGkRh-OTYeUH61Z3"
+});
+
+const serviceID = "service_bu9xavv";
+const templateID = "template_cv9tc7r";
+
+const packages = [
+    ["Royal Bridal", 2499],
+    ["Mughal Royale", 2199],
+    ["Lotus Heritage", 1999],
+    ["Arabic Elegance", 1499],
+    ["Peacock Luxe", 1799],
+    ["Mandala Queen", 1499],
+    ["Jewelled Hathphool", 1299],
+    ["Imperial Signature", 2999]
+];
+
+const $ = id => document.getElementById(id);
+const today = new Date();
+const localToday = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+$("functionDate").min = localToday;
+const params = new URLSearchParams(window.location.search);
+
+const designName = params.get("design");
+const designCost = params.get("cost");
+const designImage = params.get("image");
+
+const index = packages.findIndex(item => item[0] === designName);
+
+const selected = designName
+    ? [
+        designName,
+        Number(designCost || (index >= 0 ? packages[index][1] : 0))
+      ]
+    : null;
+
+const money = n => "₹" + n.toLocaleString("en-IN");
+
+let custom = false;
+
+// SELECTED DESIGN DETAILS
+
+if (selected) {
+    $("selectedName").textContent = selected[0];
+    $("selectedPrice").textContent = money(selected[1]);
+    $("totalPrice").textContent = money(selected[1]);
+
+    if (designImage) {
+        $("designImage").src = designImage.startsWith("http")
+            ? designImage
+            : designImage.startsWith("image/")
+                ? designImage
+                : "image/" + designImage;
+    } else if (index >= 0) {
+        $("designImage").src =
+            "image/design-" +
+            String(index + 1).padStart(2, "0") + ".jpg";
+    }
+}
+
+// MODE SWITCH
+
+function setMode(isCustom) {
+    custom = isCustom || !selected;
+
+    $("selectedSection").hidden = custom;
+    $("customSection").hidden = !custom;
+    $("totalRow").hidden = custom;
+
+    $("designTab").disabled = !selected;
+
+    $("designTab").classList.toggle("active", !custom);
+    $("customTab").classList.toggle("active", custom);
+
+    $("photoLink").required = custom;
+    $("photoLink").disabled = !custom;
+
+    $("bookingType").value = custom
+        ? "Customized"
+        : "Selected design";
+
+    $("designName").value = custom
+        ? "Customer reference image"
+        : selected[0];
+
+    $("amount").value = custom
+        ? "To be discussed"
+        : money(selected[1]);
+
+    $("status").textContent =  "";
+}
+
+$("designTab").onclick = () => setMode(false);
+$("customTab").onclick = () => setMode(true);
+
+setMode(!selected);
+
+// BOOKING SUBMIT
+
+$("bookingForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const btn = $("submitBtn");
+    btn.disabled = true;
+    btn.textContent = "Sending...";
+    $("status").textContent = "";
+
+    try {
+        const data = Object.fromEntries(
+            new FormData($("bookingForm")).entries()
+        );
+
+        // Selected design image URL
+        if (!custom) {
+            data.design_image = $("designImage").src;
+            data.photo_link = "";
+        } else {
+            data.design_image = "";
+        }
+
+        console.log("Booking details:", data);
+
+       $("bookingForm").reset();
+setMode(!selected);
+
+$("status").textContent =
+    "Booking sent successfully! Our Mehndi artist will contact you within 1 hour.";
+
+} catch (error)  {
+        console.error("Email Error:", error);
+
+        $("status").textContent =
+            "Booking failed: " + (error.text || error.message);
+
+    } finally {
+        btn.disabled = false;
+        btn.textContent = "Book Now";
+    }
+});
+</script>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        <p class="mb-2">
+            <i class="bi bi-flower1"></i> HENNA ART
+        </p>
+        <p class="mb-0">
+            Art • Beauty • Tradition
+        </p>
+        <p class="mt-3 mb-0">
+            © <span id="year"></span> Henna Art. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<!-- BOOTSTRAP JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

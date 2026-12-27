@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENNA ART</title>
+    <link rel="icon" type="image/png" href="image/Elegant%20Olive%20Henna%20Art%20Logo%20(1).png?v=2">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+<style>
+:root {
+    --olive: #576B30;
+    --cream: #FFFCCF;
+    --dark: #30391d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #fffef2;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--olive);
+    color: var(--cream);
+    padding: 7px 0;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--cream);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(87,107,48,.2);
+}
+
+.navbar-brand img {
+    width: 165px;
+    height: 85px;
+    object-fit: contain;
+}
+
+
+.navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: 16px;
+    padding: 10px 12px !important;
+    font-weight: 600;
+    margin: 0 5px;
+    transition: .3s;
+    white-space: nowrap;
+}
+html {
+    overflow-y: scroll;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--olive);
+}
+
+.nav-book {
+    background: var(--olive);
+    color: white;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: var(--dark);
+    color: white;
+}
+
+/* SERVICES DROPDOWN */
+
+.navbar .dropdown-menu {
+    background: #FFFCCF;
+    border: 1px solid rgba(87,107,48,.2);
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 8px 20px rgba(48,57,29,.12);
+}
+
+.navbar .dropdown-item {
+    color: #30391d;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.navbar .dropdown-item:hover {
+    background: #576B30;
+    color: #FFFCCF;
+}
+
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+
+
+/* ABOUT HERO */
+
+.about-hero {
+    min-height: 380px;
+    background:
+        linear-gradient(rgba(35,45,20,.55),rgba(35,45,20,.55)),
+        url("image/about-banner.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 15px;
+}
+
+.about-hero span {
+    color: #FFFCCF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.about-hero h1 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 15px 0;
+}
+
+.about-hero h1 em {
+    color: #FFFCCF;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+}
+
+.about-hero p {
+    color: #f4f1df;
+    font-size: 14px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* COMMON HEADING */
+
+.section-label {
+    color: #576B30;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-title {
+    color: #30391d;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 43px);
+    margin: 12px 0 18px;
+}
+
+.section-title span {
+    color: #576B30;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.25em;
+    font-weight: 400;
+}
+
+/* OUR STORY */
+
+.our-story {
+    padding: 85px 0;
+    background: #fffef2;
+}
+
+.story-image {
+    padding: 15px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 15px 15px 0 rgba(87,107,48,.15);
+}
+
+.story-content {
+    padding: 20px 35px;
+}
+
+.story-content p {
+    color: #73765b;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.story-signature {
+    color: #576B30;
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+}
+
+/* MISSION */
+
+.mission-section {
+    padding: 75px 0;
+    background: #FFFCCF;
+}
+
+.mission-card {
+    background: #fffef2;
+    padding: 35px 25px;
+    height: 100%;
+    text-align: center;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(48,57,29,.10);
+}
+
+.mission-icon {
+    width: 65px;
+    height: 65px;
+    background: #e9ecd9;
+    color: #576B30;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 27px;
+}
+
+.mission-card h4 {
+    color: #30391d;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.mission-card p {
+    color: #777963;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+    padding: 85px 0;
+    background: #fffef2;
+}
+.why-image{
+    width:800px;
+}
+.why-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.why-content {
+    padding: 20px 35px;
+    margin-left: 200px;
+}
+
+.why-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.why-icon {
+    min-width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #e9ecd9;
+    color: #576B30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.why-item h5 {
+    color: #30391d;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.why-item p {
+    color: #777963;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* OUR SPECIALITIES COLLECTION */
+
+.specialities-section {
+    padding: 85px 0;
+    background: #fffef2;
+    overflow: hidden;
+}
+
+.specialities-heading {
+    margin-bottom: 50px;
+}
+
+.specialities-heading span {
+    color: #576B30;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.specialities-heading h2 {
+    color: #30391d;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    margin: 12px 0;
+}
+
+.specialities-heading h2 em {
+    color: #576B30;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.25em;
+    font-weight: 400;
+}
+
+.specialities-heading p {
+    color: #777963;
+    font-size: 13px;
+}
+
+/* COLLECTION GRID */
+
+.speciality-card {
+    position: relative;
+    height: 370px;
+    border-radius: 75px 8px 100px 8px;
+    overflow: hidden;
+    background: #30391d;
+    transition: .4s ease;
+    box-shadow: 0 12px 25px rgba(48,57,29,.10);
+}
+
+.speciality-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 30px rgba(48,57,29,.18);
+}
+
+/* IMAGE */
+
+.speciality-image {
+    height: 208px;
+    width: 100%;
+    overflow: hidden;
+    background:var(--dark);
+}
+
+.speciality-image img {
+    width: 100%;
+    height: 180px;
+    border-bottom-right-radius: 100px;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.speciality-card:hover .speciality-image img {
+    transform: scale(1.07);
+}
+
+/* COLOURED CONTENT */
+
+.speciality-info {
+    position: relative;
+    min-height: 190px;
+    margin-top: -25px;
+    padding: 35px 18px 22px;
+    border-radius: 0px 0 100px 0;
+    color: #fff;
+}
+
+.speciality-card:nth-child(1) .speciality-info {
+    background:var(--dark);
+}
+
+.speciality-card:nth-child(2) .speciality-info {
+    background: #a9563d;
+}
+
+.speciality-card:nth-child(3) .speciality-info {
+    background:var(--dark);
+}
+
+.speciality-card:nth-child(4) .speciality-info {
+    background: #b18b3d;
+}
+
+.speciality-number {
+    font-size: 9px;
+    letter-spacing: 2px;
+    opacity: .75;
+    font-weight: 700;
+}
+
+.speciality-info h5 {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.speciality-info p {
+    color: rgba(255,255,255,.85);
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* COLLECTION GRID */
+
+.speciality-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    height: 360px;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(48,57,29,.12);
+    transition: .4s ease;
+}
+
+.collection-card:nth-child(even) {
+    margin-top: 22px;
+}
+
+.collection-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(48,57,29,.2);
+}
+
+.collection-image {
+    width: 100%;
+    height: 62%;
+    overflow: hidden;
+    background: #e9e9bd;
+}
+
+.collection-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.collection-card:hover .collection-image img {
+    transform: scale(1.08);
+}
+
+/* CARD DETAILS */
+
+.collection-content {
+    flex: 1;
+    padding: 16px 15px;
+    color: white;
+    position: relative;
+}
+
+.collection-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.collection-content p {
+    font-size: 10px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    opacity: .9;
+}
+
+.collection-content span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid rgba(255,255,255,.7);
+    padding-bottom: 4px;
+}
+
+/* DIFFERENT CARD COLOURS */
+
+.collection-card:nth-child(1) .collection-content {
+    background: #30391d;
+}
+
+.collection-card:nth-child(2) .collection-content {
+    background: #9b5945;
+}
+
+.collection-card:nth-child(3) .collection-content {
+    background: #263c4c;
+}
+
+.collection-card:nth-child(4) .collection-content {
+    background: #a27a3e;
+}
+/* BOOKING BANNER */
+
+.about-booking {
+    padding: 75px 15px;
+    background:
+        linear-gradient(rgba(48,57,29,.85),rgba(48,57,29,.85)),
+        url("image/about-booking.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.about-booking h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.about-booking p {
+    color: #e7e9d8;
+    font-size: 14px;
+    margin: 15px 0 25px;
+}
+
+.about-booking .nav-book {
+    background: #FFFCCF;
+    color: #30391d;
+    padding: 13px 25px;
+}
+
+
+/* FOOTER */
+/* FOOTER FIX */
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+}
+
+footer {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 35px 0 15px !important;
+    background: #30391d !important;
+    color: #FFFCCF !important;
+    opacity: 1 !important;
+    box-sizing: border-box;
+}
+
+footer p,
+footer i,
+footer span {
+    color: #FFFCCF !important;
+    text-align: center;
+    opacity: 1 !important;
+}
+
+/* REMOVE EXTRA BOTTOM SPACE */
+
+footer:last-child {
+    margin-bottom: 0 !important;
+}
+
+
+@media(max-width: 1000px) {
+
+    .navbar-brand img {
+        width: 120px;
+        height: 65px;
+    }
+    .top-bar span{
+         font-size: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .navbar-toggler {
+    border: 1px solid #FFFCCF !important;
+    padding: 7px 10px;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23576B30' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+    .nav-book {
+        margin-top: 10px;
+    }
+
+
+    /* MOBILE RESPONSIVE */
+
+    .about-hero {
+        min-height: 300px;
+        padding: 55px 18px;
+    }
+
+    .our-story,
+    .why-section {
+        padding: 55px 0;
+    }
+
+    .story-image img,
+    .why-image img {
+        height: 430px;
+    }
+
+    .story-content,
+    .why-content {
+        padding: 30px 10px 0;
+        margin-left: 20px;
+
+    }
+
+    .mission-section,
+    .specialities-section {
+        padding: 55px 0;
+    }
+
+    .speciality-card img {
+        height: 190px;
+    }
+
+    .about-booking {
+        padding: 55px 15px;
+    }
+
+    .about-hero {
+        min-height: 270px;
+    }
+
+    /* MOBILE */
+
+    .specialities-section {
+        padding: 60px 0;
+    }
+
+    .speciality-card {
+        height: 350px;
+    }
+
+    .speciality-image {
+        height: 190px;
+    }
+
+    .speciality-info {
+        min-height: 180px;
+        padding: 30px 15px 20px;
+    }
+
+    .specialities-section {
+        padding: 50px 15px;
+    }
+
+    .specialities-heading {
+        margin-bottom: 30px;
+    }
+
+    .speciality-card {
+        height: 320px;
+        border-radius: 55px 8px 70px 8px;
+    }
+
+    .speciality-image img {
+        height: 160px;
+        border-bottom-right-radius: 70px;
+    }
+
+    .speciality-info {
+        min-height: 170px;
+        padding: 27px 13px 15px;
+    }
+
+    .speciality-info h5 {
+        font-size: 16px;
+    }
+
+    .speciality-info p {
+        font-size: 10px;
+    }
+
+    .mission-card {
+        padding: 28px 20px;
+    }
+
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container d-flex justify-content-between">
+        <span>Elevate tradition with our exquisite Mehendi designs</span>
+        <span><i class="bi bi-telephone"></i> +91 12345 67890</span>
+    </div>
+</div>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid px-lg-5">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="image/Elegant Olive Henna Art Logo (1).png" alt="Henna Art Logo">
+        </a>
+
+        <button class="navbar-toggler shadow-none"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#mainNavbar"
+    aria-controls="mainNavbar"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+</button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link " href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="designs.html">Designs</a>
+                </li>
+              
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="service.html"
+       id="servicesDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        Services
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+
+        <li>
+            <a class="dropdown-item" href="service-areas.html">
+                Service Areas
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="pricing.html">
+                Pricing
+            </a>
+        </li>
+
+    </ul>
+</li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-book ms-lg-3">
+                Book Now 
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ABOUT HERO -->
+
+<section class="about-hero">
+    <div class="container">
+        <span>WELCOME TO HENNA ART</span>
+
+        <h1>About <em>Our Art</em></h1>
+
+        <p>
+            Where creativity meets tradition, bringing beautiful
+            Mehndi designs to your most memorable moments.
+        </p>
+    </div>
+</section>
+
+
+<!-- OUR STORY -->
+
+<section class="our-story">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+                <div class="story-image">
+                    <img src="image/about-story.png" alt="Beautiful Mehndi Art">
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="story-content">
+
+                    <span class="section-label">OUR STORY</span>
+
+                    <h2 class="section-title">
+                        The Beauty of <span>Henna Art</span>
+                    </h2>
+
+                    <p>
+                        Henna Art is dedicated to celebrating the beauty
+                        of traditional Mehndi through creative and elegant
+                        henna designs.
+                    </p>
+
+                    <p>
+                        From graceful Arabic patterns to detailed bridal
+                        artwork, we love creating designs that add a
+                        special touch to your celebrations.
+                    </p>
+
+                    <p>
+                        Every design is created with care, creativity and
+                        attention to detail, making your special occasions
+                        even more memorable.
+                    </p>
+
+                    <div class="story-signature">Art with Love</div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OUR MISSION -->
+
+<section class="mission-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="section-label">WHAT WE BELIEVE</span>
+            <h2 class="section-title">Our <span>Purpose</span></h2>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="bi bi-heart"></i>
+                    </div>
+                    <h4>Our Passion</h4>
+                    <p>
+                        We love transforming traditional henna art
+                        into beautiful designs for every occasion.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="bi bi-flower1"></i>
+                    </div>
+                    <h4>Our Creativity</h4>
+                    <p>
+                        We bring together different patterns, styles
+                        and artistic ideas to create unique designs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h4>Our Promise</h4>
+                    <p>
+                        We focus on beautiful detailing and thoughtful
+                        designs to make every moment special.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-section">
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+                <div class="why-image">
+                    <img src="image/about-why.png" alt="Traditional Henna Design">
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="why-content">
+
+                    <span class="section-label">WHY HENNA ART</span>
+
+                    <h2 class="section-title">
+                        Why Choose <span>Us?</span>
+                    </h2>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="bi bi-brush"></i>
+                        </div>
+                        <div>
+                            <h5>Creative Designs</h5>
+                            <p>
+                                Beautiful patterns inspired by traditional
+                                and modern Mehndi styles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="bi bi-gem"></i>
+                        </div>
+                        <div>
+                            <h5>Attention to Detail</h5>
+                            <p>
+                                Every design is carefully planned with
+                                attention to its fine details.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="bi bi-calendar-heart"></i>
+                        </div>
+                        <div>
+                            <h5>Designs for Every Occasion</h5>
+                            <p>
+                                Mehndi styles for weddings, engagements,
+                                festivals and special celebrations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon">
+                            <i class="bi bi-hand-thumbs-up"></i>
+                        </div>
+                        <div>
+                            <h5>Personalised Choices</h5>
+                            <p>
+                                Explore different designs and choose
+                                the style you love.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- OUR SPECIALITIES COLLECTION -->
+
+<section class="specialities-section">
+
+    <div class="container">
+
+        <div class="specialities-heading text-center">
+
+            <span>HENNA ART COLLECTION</span>
+
+            <h2>Explore Our <em>Specialities</em></h2>
+
+            <p>
+                Beautiful Mehndi artistry for every special occasion.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- CARD 1 -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="speciality-card">
+
+                    <div class="speciality-image">
+                        <img src="image/bridal-mehndii.jpg"
+                             alt="Bridal Mehndi">
+                    </div>
+
+                    <div class="speciality-info">
+
+                        <span class="speciality-number">01 / COLLECTION</span>
+
+                        <h5>Bridal Mehndi</h5>
+
+                        <p>
+                            Intricate traditional artwork for your
+                            beautiful wedding moments.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="speciality-card">
+
+                    <div class="speciality-image">
+                        <img src="image/arabic-florall.jpg"
+                             alt="Arabic Mehndi">
+                    </div>
+
+                    <div class="speciality-info">
+
+                        <span class="speciality-number">02 / COLLECTION</span>
+
+                        <h5>Arabic Mehndi</h5>
+
+                        <p>
+                            Graceful floral patterns with elegant
+                            flowing henna details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="speciality-card">
+
+                    <div class="speciality-image">
+                        <img src="image/minimal-mehndi.jpg"
+                             alt="Minimal Mehndi">
+                    </div>
+
+                    <div class="speciality-info">
+
+                        <span class="speciality-number">03 / COLLECTION</span>
+
+                        <h5>Minimal Mehndi</h5>
+
+                        <p>
+                            Simple and modern patterns for a
+                            charming, stylish look.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="speciality-card">
+
+                    <div class="speciality-image">
+                        <img src="image/indo-arabicc.jpg"
+                             alt="Indo Arabic Mehndi">
+                    </div>
+
+                    <div class="speciality-info">
+
+                        <span class="speciality-number">04 / COLLECTION</span>
+
+                        <h5>Indo Arabic</h5>
+
+                        <p>
+                            A beautiful blend of Indian details
+                            and Arabic floral artistry.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- BOOKING BANNER -->
+
+<section class="about-booking">
+    <div class="container">
+
+        <h2>Make Your Moments More Beautiful</h2>
+
+        <p>
+            Explore our Mehndi collections and book your favourite design.
+        </p>
+
+        <a href="booking.html" class="nav-book">
+            Book Your Design <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        <p class="mb-2">
+            <i class="bi bi-flower1"></i> HENNA ART
+        </p>
+        <p class="mb-0">
+            Art • Beauty • Tradition
+        </p>
+        <p class="mt-3 mb-0">
+            © <span id="year"></span> Henna Art. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<!-- BOOTSTRAP JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

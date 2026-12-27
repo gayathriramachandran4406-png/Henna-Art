@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENNA ART</title>
+     <link rel="icon" type="image/png" href="image/Elegant Olive Henna Art Logo (1).png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<style>
+:root {
+    --olive: #576B30;
+    --cream: #FFFCCF;
+    --dark: #30391d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #fffef2;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--olive);
+    color: var(--cream);
+    padding: 7px 0;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--cream);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(87,107,48,.2);
+}
+
+.navbar-brand img {
+    width: 165px;
+    height: 85px;
+    object-fit: contain;
+}
+
+
+.navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: 16px;
+    padding: 10px 12px !important;
+    font-weight: 600;
+    margin: 0 5px;
+    transition: .3s;
+    white-space: nowrap;
+}
+html {
+    overflow-y: scroll;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--olive);
+}
+
+.nav-book {
+    background: var(--olive);
+    color: white;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: var(--dark);
+    color: white;
+}
+
+/* SERVICES DROPDOWN */
+
+.navbar .dropdown-menu {
+    background: #FFFCCF;
+    border: 1px solid rgba(87,107,48,.2);
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 8px 20px rgba(48,57,29,.12);
+}
+
+.navbar .dropdown-item {
+    color: #30391d;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.navbar .dropdown-item:hover {
+    background: #576B30;
+    color: #FFFCCF;
+}
+
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    padding: 35px 0 55px;
+    background: #fffef2;
+}
+
+.hero-box {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    background: #e9e9bd;
+    border-radius: 22px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .6s ease;
+}
+
+/* BIG BACKGROUND TEXT */
+
+.background-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(110px, 23vw, 280px);
+    font-weight: 800;
+    color: rgba(255,255,255,.65);
+    letter-spacing: 5px;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* DECORATION */
+
+.decor-image {
+    position: absolute;
+    width: 725px;
+    height: 450px;
+    object-fit: contain;
+    opacity: 0.65;
+    z-index: 1;
+}
+
+.decor-one {
+    top: 25px;
+    left: 0px;
+    transform: translatex(-320px);
+}
+
+.decor-two {
+    bottom: 25px;
+    right: 25px;
+    transform: translatex(350px);
+}
+
+/* MAIN DESIGN CARD */
+
+.design-showcase {
+    position: relative;
+    z-index: 2;
+    width: 78%;
+    max-width: 1000px;
+    min-height: 370px;
+    background: var(--cream);
+    border-radius: 17px;
+    box-shadow: 0 18px 45px rgba(40,45,20,.18);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    overflow: hidden;
+    animation: cardAppear .8s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.design-info {
+    padding: 35px;
+}
+
+.small-label {
+    color: var(--olive);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.design-info h1 {
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 700;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.design-info h1 span {
+    color: var(--olive);
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.2em;
+    font-weight: 400;
+}
+
+.design-info p {
+    color: #686d4d;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 370px;
+}
+
+.design-image-area {
+    height: 370px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: rgba(87,107,48,.08);
+}
+
+.design-image {
+    width: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    animation: floatDesign 3s ease-in-out infinite;
+}
+
+@keyframes floatDesign {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* BUTTONS */
+
+.design-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.design-buttons button,
+.design-buttons a {
+    border: none;
+    background: var(--olive);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.design-buttons button:hover,
+.design-buttons a:hover {
+    background: var(--dark);
+    color: white;
+}
+
+/* SLIDER ARROWS */
+
+.slider-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: var(--cream);
+    color: var(--olive);
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0 4px 12px #0002;
+    transition: .3s;
+}
+
+.slider-arrow:hover {
+    background: var(--olive);
+    color: white;
+}
+
+.prev {
+    left: 18px;
+}
+
+.next {
+    right: 18px;
+}
+
+/* SLIDER DOTS */
+
+.slider-dots {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    z-index: 5;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(87,107,48,.35);
+}
+
+.dot.active {
+    background: var(--olive);
+    transform: scale(1.3);
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    padding: 65px 15px;
+    text-align: center;
+    background: var(--cream);
+}
+
+.welcome-section h2 {
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.welcome-section p {
+    color: #73765b;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 680px;
+    margin: 15px auto 25px;
+}
+
+.script-text {
+    font-family: 'Great Vibes', cursive;
+    color: var(--olive);
+    font-size: 43px;
+}
+
+
+/* TRENDING MEHNDI SECTION */
+
+.trending-section {
+    padding: 85px 0;
+    background: #fffef2;
+    overflow: hidden;
+}
+
+.trending-heading {
+    margin-bottom: 45px;
+}
+
+.trending-heading span {
+    color: #576B30;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.trending-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    color: #30391d;
+    margin: 12px 0;
+}
+
+.trending-heading h2 em {
+    color: #576B30;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: 1.25em;
+}
+
+.trending-heading p {
+    color: #777963;
+    font-size: 14px;
+}
+
+/* BOOK */
+
+.mehndi-book {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 480px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #fffdf4;
+    box-shadow: 0 20px 55px rgba(48,57,29,.15);
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* LEFT IMAGE PAGE */
+
+.book-image-page {
+    position: relative;
+    min-height: 480px;
+    background: #e8e5d5;
+    overflow: hidden;
+}
+
+.book-image-page img {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    transition: opacity .35s ease;
+}
+
+.page-number {
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    z-index: 2;
+    color: #576B30;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    background: #fffccf;
+    padding: 8px 12px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    z-index: 2;
+    background: rgba(255,252,207,.92);
+    color: #30391d;
+    padding: 10px 16px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+/* RIGHT DETAILS PAGE */
+
+.book-details-page {
+    min-height: 480px;
+    padding: 28px 35px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        radial-gradient(circle at 100% 0%, rgba(87,107,48,.06), transparent 35%),
+        #fffdf4;
+    border-left: 1px solid rgba(87,107,48,.12);
+}
+
+.book-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #89906e;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.design-details {
+    padding: 35px 0 25px;
+}
+
+.design-tag {
+    display: inline-block;
+    color: #576B30;
+    background: #eff0df;
+    padding: 7px 12px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.design-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #30391d;
+    font-size: clamp(27px, 3vw, 38px);
+    margin: 20px 0 12px;
+}
+
+.design-details p {
+    max-width: 380px;
+    color: #777963;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.design-features {
+    display: flex;
+    gap: 35px;
+    margin-top: 28px;
+    padding: 18px 0;
+    border-top: 1px solid #e7e5d6;
+    border-bottom: 1px solid #e7e5d6;
+}
+
+.design-features div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.design-features span,
+.book-price span {
+    color: #92947d;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.design-features strong {
+    color: #30391d;
+    font-size: 12px;
+}
+
+.book-price {
+    margin-top: 22px;
+}
+
+.book-price h4 {
+    color: #576B30;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 6px 0 0;
+}
+
+.book-now-btn {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 22px;
+    padding: 13px 20px;
+    max-width: 235px;
+    background: #576B30;
+    color: #fffccf;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: .3s;
+}
+
+.book-now-btn:hover {
+    background: #30391d;
+    color: white;
+}
+
+.book-now-btn span {
+    font-size: 17px;
+}
+
+/* BOOK BOTTOM */
+
+.book-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid #e7e5d6;
+    padding-top: 15px;
+}
+
+.book-bottom button {
+    border: none;
+    background: transparent;
+    color: #576B30;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.book-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.book-dots button {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    padding: 0;
+    background: #c9cbb6;
+}
+
+.book-dots button.active {
+    background: #576B30;
+    transform: scale(1.5);
+}
+
+.price-note {
+    margin-top: 22px;
+    font-size: 11px;
+    color: #888a76;
+}
+
+/* FOOTER */
+/* FOOTER FIX */
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+}
+
+footer {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 35px 0 15px !important;
+    background: #30391d !important;
+    color: #FFFCCF !important;
+    opacity: 1 !important;
+    box-sizing: border-box;
+}
+
+footer p,
+footer i,
+footer span {
+    color: #FFFCCF !important;
+    text-align: center;
+    opacity: 1 !important;
+}
+
+/* REMOVE EXTRA BOTTOM SPACE */
+
+footer:last-child {
+    margin-bottom: 0 !important;
+}
+
+
+/* MOBILE VIEW */
+
+@media(max-width: 1000px) {
+
+    .navbar-brand img {
+        width: 120px;
+        height: 65px;
+    }
+    .top-bar span{
+         font-size: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .navbar-toggler {
+    border: 1px solid #FFFCCF !important;
+    padding: 7px 10px;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23576B30' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+    .nav-book {
+        margin-top: 10px;
+    }
+
+    .hero-section {
+        padding: 20px 0 35px;
+    }
+
+    .hero-box {
+        min-height: 660px;
+        border-radius: 18px;
+    }
+
+    .background-text {
+        font-size: 100px;
+        writing-mode: vertical-rl;
+        left: 50%;
+        opacity: .8;
+    }
+
+    .decor-image {
+        width: 48px;
+        height: 48px;
+    }
+
+    .decor-one {
+        top: 12px;
+        left: 10px;
+    }
+
+    .decor-two {
+        bottom: 12px;
+        right: 10px;
+    }
+
+    .design-showcase {
+        width: 76%;
+        max-width: 340px;
+        min-height: 0;
+        height: 515px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        border-radius: 18px;
+    }
+
+    .design-image-area {
+        order: 1;
+        width: 100%;
+        height: 180px;
+        min-height: 240px;
+    }
+
+    .design-image {
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .design-info {
+        order: 2;
+        padding: 15px 17px 18px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .small-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .design-info h1 {
+        font-size: 25px;
+        margin: 7px 0;
+    }
+
+    .design-info h1 span {
+        display: inline;
+        font-size: 1.2em;
+    }
+
+    .design-info p {
+        font-size: 10px;
+        line-height: 1.5;
+        margin: 5px auto;
+    }
+
+    .design-buttons {
+        justify-content: center;
+        gap: 7px;
+        margin-top: 12px;
+    }
+
+    .design-buttons button,
+    .design-buttons a {
+        padding: 8px 13px;
+        font-size: 10px;
+    }
+
+    .slider-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+
+    .prev {
+        left: 5px;
+    }
+
+    .next {
+        right: 5px;
+    }
+
+    .welcome-section {
+        padding: 48px 18px;
+    }
+
+    .script-text {
+        font-size: 35px;
+    }
+
+    .trending-section {
+        padding: 55px 12px;
+    }
+
+    .trending-heading {
+        margin-bottom: 28px;
+    }
+
+    .mehndi-book {
+        max-width: 430px;
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .book-image-page {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .book-image-page img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .book-details-page {
+        min-height: 420px;
+        padding: 22px 20px 18px;
+        border-left: none;
+        border-top: 1px solid rgba(87,107,48,.12);
+    }
+
+    .design-details {
+        padding: 25px 0 20px;
+    }
+
+    .design-details h3 {
+        font-size: 29px;
+        margin: 15px 0 10px;
+    }
+
+    .design-details p {
+        font-size: 12px;
+    }
+
+    .design-features {
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .design-features strong {
+        font-size: 11px;
+    }
+
+    .book-price {
+        margin-top: 18px;
+    }
+
+    .book-price h4 {
+        font-size: 27px;
+    }
+
+    .book-now-btn {
+        margin-top: 16px;
+    }
+
+    .book-bottom button {
+        font-size: 9px;
+    }
+
+    .book-details-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .design-features {
+        gap: 12px;
+    }
+
+    .book-bottom {
+        gap: 5px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container d-flex justify-content-between">
+        <span>Elevate tradition with our exquisite Mehendi designs</span>
+        <span><i class="bi bi-telephone"></i> +91 12345 67890</span>
+    </div>
+</div>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid px-lg-5">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="image/Elegant Olive Henna Art Logo (1).png" alt="Henna Art Logo">
+        </a>
+
+        <button class="navbar-toggler shadow-none"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#mainNavbar"
+    aria-controls="mainNavbar"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+</button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="designs.html">Designs</a>
+                </li>
+
+                
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="service.html"
+       id="servicesDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        Services
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+
+        <li>
+            <a class="dropdown-item" href="service-areas.html">
+                Service Areas
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="pricing.html">
+                Pricing
+            </a>
+        </li>
+
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-book ms-lg-3">
+                Book Now <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO ANIMATED MEHNDI SHOWCASE -->
+
+<section class="hero-section">
+
+    <div class="container-fluid px-lg-5">
+
+        <div class="hero-box" id="heroBox">
+
+            <div class="background-text" id="backgroundText">
+                HENNA
+            </div>
+
+            <!-- Left Decoration Image -->
+<img src="image/mehandi.png" class="decor-image decor-one" alt="Decoration">
+
+<!-- Right Decoration Image -->
+<img src="image/mehandi right.png" class="decor-image decor-two" alt="Decoration">
+
+            <!-- PREVIOUS BUTTON -->
+
+            <button class="slider-arrow prev" id="prevSlide">
+                <i class="bi bi-chevron-double-left"></i>
+            </button>
+
+
+            <!-- MAIN DESIGN CARD -->
+
+            <div class="design-showcase" id="designCard">
+
+                <div class="design-info">
+
+                    <div class="small-label" id="designCategory">
+                        Bridal Collection
+                    </div>
+
+                    <h1 id="designTitle">
+                        Beautiful <span>Bridal Mehendi</span>
+                    </h1>
+
+                    <p id="designDescription">
+                        Celebrate your beautiful moments with elegant
+                        and detailed traditional henna artistry.
+                    </p>
+
+                    <div class="design-buttons">
+
+                        <button id="previousDesign">
+                            <i class="bi bi-arrow-left"></i> Prev
+                        </button>
+
+                        <a href="booking.html">
+                            BOOK NOW
+                        </a>
+
+                        <button id="nextDesign">
+                            Next <i class="bi bi-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MEHNDI IMAGE -->
+
+                <div class="design-image-area">
+
+                    <img
+                        src="image/mehndi-bridal.png"
+                        id="mehndiImage"
+                        class="design-image"
+                        alt="Bridal Mehendi design">
+
+                </div>
+                
+
+            </div>
+
+
+            <!-- NEXT BUTTON -->
+
+            <button class="slider-arrow next" id="nextSlide">
+                <i class="bi bi-chevron-double-right"></i>
+            </button>
+
+
+            <!-- SLIDER DOTS -->
+
+            <div class="slider-dots">
+
+                <button class="dot active" data-slide="0"></button>
+                <button class="dot" data-slide="1"></button>
+                <button class="dot" data-slide="2"></button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WELCOME SECTION -->
+
+<section class="welcome-section ">
+
+    <div class="container">
+
+        <div class="small-label">Welcome to Henna Art</div>
+
+        <h2>A Touch of Tradition, A Lifetime of Memories</h2>
+
+        <div class="script-text">
+            Beautiful Mehendi for Beautiful Moments
+        </div>
+
+        <p>
+            From wedding celebrations to your happiest family occasions,
+            let our Mehendi art add elegance and tradition to every special
+            moment. Discover beautiful designs and book your artist with ease.
+        </p>
+
+        <a href="about.html" class="nav-book">
+            Discover More <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- TRENDING MEHNDI DESIGNS -->
+<section class="trending-section" id="trendingDesigns">
+
+    <div class="container">
+
+        <div class="trending-heading text-center">
+            <span>OUR COLLECTION</span>
+            <h2>Trending <em>Mehndi Designs</em></h2>
+            <p>Explore our beautiful henna designs and find your perfect style.</p>
+        </div>
+
+        <div class="mehndi-book">
+
+            <!-- LEFT PAGE : IMAGE -->
+            <div class="book-image-page">
+                <div class="page-number" id="leftPage">01</div>
+
+                <img src="image/arabic-floral.jpg"
+                     id="bookImage"
+                     alt="Arabic Floral Mehndi Design">
+
+                <div class="image-caption" id="imageCaption">
+                    ARABIC FLORAL
+                </div>
+            </div>
+
+            <!-- RIGHT PAGE : DETAILS -->
+            <div class="book-details-page">
+
+                <div class="book-top">
+                    <span>HENNA ART COLLECTION</span>
+                    <span id="rightPage">01 / 04</span>
+                </div>
+
+                <div class="design-details">
+
+                    <span class="design-tag" id="designTag">
+                        TRENDING DESIGN
+                    </span>
+
+                    <h3 id="bookTitle">Arabic Floral</h3>
+
+                    <p id="bookDescription">
+                        Elegant flowing floral patterns with delicate leaves
+                        and beautiful Arabic detailing.
+                    </p>
+
+                    <div class="design-features">
+                        <div>
+                            <span>STYLE</span>
+                            <strong id="bookStyle">Arabic</strong>
+                        </div>
+
+                        <div>
+                            <span>SUITABLE FOR</span>
+                            <strong id="bookOccasion">Festivals & Functions</strong>
+                        </div>
+                    </div>
+
+                    <div class="book-price">
+                        <span>STARTING FROM</span>
+                        <h4 id="bookPrice">₹799</h4>
+                    </div>
+
+                    <a href="booking.html"
+                       class="book-now-btn"
+                       id="bookNow">
+                        BOOK THIS DESIGN
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="book-bottom">
+                    <button type="button" id="bookPrev">← PREVIOUS</button>
+
+                    
+                    <div class="book-dots" id="bookDots"></div>
+
+
+                    <button type="button" id="bookNext">NEXT →</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="price-note text-center">
+            *Prices are starting prices and may vary depending on design coverage.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        <p class="mb-2">
+            <i class="bi bi-flower1"></i> HENNA ART
+        </p>
+        <p class="mb-0">
+            Art • Beauty • Tradition
+        </p>
+        <p class="mt-3 mb-0">
+            © <span id="year"></span> Henna Art. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+<!-- BOOTSTRAP JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- JAVASCRIPT SLIDER -->
+<script>
+
+const mehndiSlides = [
+
+    {
+        category: "Bridal Collection",
+        title: 'Beautiful <span>Bridal Mehendi</span>',
+        description: "Elegant and intricate bridal designs for your unforgettable wedding day.",
+        image: "image/mehndi-bridal.png",
+        color: "#e9e9bd"
+    },
+
+    {
+        category: "Arabic Collection",
+        title: 'Elegant <span>Arabic Mehendi</span>',
+        description: "Graceful Arabic patterns with beautiful floral details.",
+        image: "image/mehndi-arabic.png",
+        color: "#edc7a3"
+    },
+
+    {
+        category: "Traditional Collection",
+        title: 'Traditional <span>Henna Art</span>',
+        description: "Celebrate tradition with timeless and detailed Mehendi designs.",
+        image: "image/mehndi-traditional.png",
+        color: "#e8c5b8"
+    }
+
+];
+
+let currentIndex = 0;
+
+const heroBox = document.getElementById("heroBox");
+const designCard = document.getElementById("designCard");
+const mehndiImage = document.getElementById("mehndiImage");
+const dots = document.querySelectorAll(".dot");
+
+
+function showMehndi(index) {
+
+    currentIndex = (index + mehndiSlides.length) % mehndiSlides.length;
+
+    const slide = mehndiSlides[currentIndex];
+
+    document.getElementById("designCategory").textContent = slide.category;
+
+    document.getElementById("designTitle").innerHTML = slide.title;
+
+    document.getElementById("designDescription").textContent = slide.description;
+
+    mehndiImage.src = slide.image;
+    mehndiImage.alt = slide.category + " design";
+
+    heroBox.style.backgroundColor = slide.color;
+
+    dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === currentIndex);
+    });
+
+    // Restart card entrance animation
+    designCard.style.animation = "none";
+    void designCard.offsetWidth;
+    designCard.style.animation = "cardAppear .8s ease";
+
+}
+
+
+// Previous and Next buttons
+
+document.getElementById("prevSlide").addEventListener("click", () => {
+    showMehndi(currentIndex - 1);
+    restartTimer();
+});
+
+document.getElementById("nextSlide").addEventListener("click", () => {
+    showMehndi(currentIndex + 1);
+    restartTimer();
+});
+
+document.getElementById("previousDesign").addEventListener("click", () => {
+    showMehndi(currentIndex - 1);
+    restartTimer();
+});
+
+document.getElementById("nextDesign").addEventListener("click", () => {
+    showMehndi(currentIndex + 1);
+    restartTimer();
+});
+
+
+// Dots navigation
+
+dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+        showMehndi(index);
+        restartTimer();
+    });
+});
+
+
+// Automatic slider
+
+let sliderTimer;
+
+function startTimer() {
+    clearInterval(sliderTimer);
+
+    sliderTimer = setInterval(() => {
+        showMehndi(currentIndex + 1);
+    }, 5000);
+}
+
+function restartTimer() {
+    startTimer();
+}
+
+heroBox.addEventListener("mouseenter", () => {
+    clearInterval(sliderTimer);
+});
+
+heroBox.addEventListener("mouseleave", startTimer);
+
+// Footer year
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+startTimer();
+
+
+// MEHNDI BOOK SLIDER
+
+const mehndiBookData = [
+    {
+        title: "Arabic Floral",
+        category: "TRENDING DESIGN",
+        description: "Elegant flowing floral patterns with delicate leaves and beautiful Arabic detailing.",
+        image: "image/arabic-floral.jpg",
+        style: "Arabic",
+        occasion: "Festivals & Functions",
+        price: "₹799"
+    },
+    {
+        title: "Bridal Mehndi",
+        category: "BRIDAL SPECIAL",
+        description: "Intricate full-hand bridal patterns with beautiful traditional motifs.",
+        image: "image/bridal-mehndi.jpg",
+        style: "Traditional",
+        occasion: "Wedding",
+        price: "₹2,999"
+    },
+    {
+        title: "Minimal Mehndi",
+        category: "MODERN TREND",
+        description: "Simple and stylish minimal henna patterns for an elegant look.",
+        image: "image/minimal-mehndi.jpg",
+        style: "Minimal",
+        occasion: "Casual & Parties",
+        price: "₹399"
+    },
+    {
+        title: "Indo Arabic",
+        category: "POPULAR DESIGN",
+        description: "A beautiful combination of Indian detailing and Arabic floral patterns.",
+        image: "image/indo-arabic.jpg",
+        style: "Indo Arabic",
+        occasion: "Engagement & Events",
+        price: "₹1,299"
+    },
+    {
+        title: "Rajasthani Mehndi",
+        category: "ROYAL COLLECTION",
+        description: "Traditional Rajasthani patterns featuring detailed figures and cultural motifs.",
+        image: "image/rajasthani-mehndi.jpg",
+        style: "Rajasthani",
+        occasion: "Wedding & Festivals",
+        price: "₹1,999"
+    },
+    {
+        title: "Mandala Mehndi",
+        category: "ELEGANT COLLECTION",
+        description: "Beautiful circular mandala patterns with symmetrical floral detailing.",
+        image: "image/mandala-mehndi.jpg",
+        style: "Mandala",
+        occasion: "Functions & Parties",
+        price: "₹699"
+    },
+    {
+        title: "Peacock Mehndi",
+        category: "ARTISTIC DESIGN",
+        description: "Graceful peacock motifs blended with intricate traditional henna patterns.",
+        image: "image/peacock-mehndi.jpg",
+        style: "Peacock",
+        occasion: "Wedding & Festivals",
+        price: "₹1,499"
+    },
+    {
+        title: "Jewellery Mehndi",
+        category: "SPECIAL COLLECTION",
+        description: "Jewellery-inspired henna designs featuring bracelet, ring and chain patterns.",
+        image: "image/jewellery-mehndi.jpg",
+        style: "Jewellery",
+        occasion: "Engagement & Parties",
+        price: "₹999"
+    },
+    {
+        title: "Pakistani Mehndi",
+        category: "SIGNATURE DESIGN",
+        description: "Detailed Pakistani henna artistry with delicate florals and graceful patterns.",
+        image: "image/pakistani-mehndi.jpg",
+        style: "Pakistani",
+        occasion: "Wedding & Events",
+        price: "₹1,799"
+    },
+    {
+        title: "Engagement Mehndi",
+        category: "CELEBRATION SPECIAL",
+        description: "A charming combination of elegant motifs created for your special engagement day.",
+        image: "image/engagement-mehndi.jpg",
+        style: "Engagement",
+        occasion: "Engagement",
+        price: "₹1,499"
+    }
+];
+
+let currentBookPage = 0;
+
+const bookDots = document.getElementById("bookDots");
+
+// Automatically create 10 page dots
+bookDots.innerHTML = mehndiBookData.map((design, index) => `
+    <button
+        type="button"
+        data-page="${index}"
+        aria-label="Go to ${design.title}"
+        class="${index === 0 ? "active" : ""}">
+    </button>
+`).join("");
+
+function showBookPage(index) {
+
+    currentBookPage =
+        (index + mehndiBookData.length) % mehndiBookData.length;
+
+    const design = mehndiBookData[currentBookPage];
+
+    document.getElementById("bookImage").src = design.image;
+    document.getElementById("bookImage").alt = design.title + " Mehndi Design";
+
+    document.getElementById("imageCaption").textContent =
+        design.title.toUpperCase();
+
+    document.getElementById("leftPage").textContent =
+        String(currentBookPage + 1).padStart(2, "0");
+
+    document.getElementById("rightPage").textContent =
+        String(currentBookPage + 1).padStart(2, "0") +
+        " / " + String(mehndiBookData.length).padStart(2, "0");
+
+    document.getElementById("designTag").textContent = design.category;
+    document.getElementById("bookTitle").textContent = design.title;
+    document.getElementById("bookDescription").textContent = design.description;
+    document.getElementById("bookStyle").textContent = design.style;
+    document.getElementById("bookOccasion").textContent = design.occasion;
+    document.getElementById("bookPrice").textContent = design.price;
+
+    // ADDED: Book Now - Selected Design
+const params = new URLSearchParams({
+    design: design.title,
+    cost: design.price.replace(/[^\d]/g, ""),
+    image: design.image
+});
+
+document.getElementById("bookNow").href =
+    `booking.html?${params.toString()}`;
+}
+
+// NEXT
+document.getElementById("bookNext").addEventListener("click", () => {
+    showBookPage(currentBookPage + 1);
+});
+
+// PREVIOUS
+document.getElementById("bookPrev").addEventListener("click", () => {
+    showBookPage(currentBookPage - 1);
+});
+
+// DOT NAVIGATION
+bookDots.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-page]");
+
+    if (button) {
+        showBookPage(Number(button.dataset.page));
+    }
+});
+
+// INITIAL DESIGN
+showBookPage(0);
+
+</script>
+</body>
+</html>

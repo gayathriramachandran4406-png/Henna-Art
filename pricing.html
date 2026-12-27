@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENNA ART</title>
+    <link rel="icon" type="image/png" href="image/Elegant%20Olive%20Henna%20Art%20Logo%20(1).png?v=2">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<style>
+:root {
+    --olive: #576B30;
+    --cream: #FFFCCF;
+    --dark: #30391d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #fffef2;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--olive);
+    color: var(--cream);
+    padding: 7px 0;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--cream);
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(87,107,48,.2);
+}
+
+.navbar-brand img {
+    width: 165px;
+    height: 85px;
+    object-fit: contain;
+}
+
+
+.navbar-nav .nav-link {
+    color: var(--dark);
+    font-size: 16px;
+    padding: 10px 12px !important;
+    font-weight: 600;
+    margin: 0 5px;
+    transition: .3s;
+    white-space: nowrap;
+}
+html {
+    overflow-y: scroll;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--olive);
+}
+
+.nav-book {
+    background: var(--olive);
+    color: white;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: var(--dark);
+    color: white;
+}
+
+/* SERVICES DROPDOWN */
+
+.navbar .dropdown-menu {
+    background: #FFFCCF;
+    border: 1px solid rgba(87,107,48,.2);
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 8px 20px rgba(48,57,29,.12);
+}
+
+.navbar .dropdown-item {
+    color: #30391d;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.navbar .dropdown-item:hover {
+    background: #576B30;
+    color: #FFFCCF;
+}
+
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+.pricing-page {
+  --olive: #56621c;
+  --cream: #f8f2e4;
+  --gold: #e5d5a6;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top left, #fffaf0, var(--cream) 65%);
+}
+
+.pricing-hero {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  padding: 38px 0 48px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding-right: 44%;
+}
+
+.eyebrow {
+  color: var(--olive);
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font: 600 clamp(42px, 5vw, 76px)/1.1 "Playfair Display", serif;
+  margin: 12px 0;
+}
+
+.hero-content h1 span {
+  display: block;
+  font: 400 clamp(46px, 5.5vw, 84px)/1.15 "Great Vibes", cursive;
+  color: var(--olive);
+}
+
+.hero-content p { margin: 12px 0; }
+.hero-flourish { color: var(--olive); }
+
+.hero-photo {
+  position: absolute;
+  top: -12%;
+  right: -3%;
+  width: 52%;
+  height: 118%;
+  border: 2px solid var(--olive);
+  border-radius: 50% 0 0 50%;
+  padding: 7px;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.package-section { padding-top: 60px; }
+
+.package-card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 16px 22px;
+  border: 1px solid var(--gold);
+  border-radius: 26px;
+  background: #faf5e9;
+  box-shadow: 0 5px 16px #78652c15;
+}
+
+.package-card.popular {
+  border: 2px solid var(--olive);
+  background: #f5efd9;
+}
+
+.package-photo {
+  width: 150px;
+  height: 135px;
+  margin: -38px 0 14px;
+  padding: 4px;
+  border: 2px solid var(--olive);
+  border-radius: 100px 100px 0 0;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.package-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.package-card h2 {
+  font: 600 24px "Playfair Display", serif;
+  margin: 0 0 5px;
+}
+
+.package-card p { font-size: 14px; margin-bottom: 8px; }
+
+.package-price {
+  font: 700 38px "Playfair Display", serif;
+  color: var(--olive);
+}
+
+.package-card ul {
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  margin: 12px 0 20px;
+  font-size: 14px;
+}
+
+.package-card li { margin: 6px 0; }
+.package-card li::before {
+  content: "✓";
+  color: var(--olive);
+  font-weight: 600;
+  margin-right: 9px;
+}
+
+.ribbon {
+  position: absolute;
+  top: -15px;
+  right: 8px;
+  background: var(--olive);
+  color: white;
+  padding: 8px 10px;
+  border-radius: 5px 5px 12px 12px;
+  font-size: 11px;
+}
+
+.book-btn {
+  margin-top: auto;
+  background: var(--olive);
+  color: white;
+  padding: 10px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.book-btn:hover { background: #394511; color: white; }
+
+.pricing-bottom {
+  padding-top: 32px;
+  padding-bottom: 24px;
+  text-align: center;
+  color: var(--olive);
+}
+
+.bottom-strip {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  border: 1px solid var(--gold);
+  border-radius: 22px;
+  padding: 16px;
+}
+
+.pricing-bottom p {
+  font: 36px "Great Vibes", cursive;
+  margin: 16px 0 0;
+}
+
+@media (min-width: 1000px) {
+  #packageCards { --bs-gutter-y: 5rem; }
+}
+
+@media (max-width: 1000px) {
+  .pricing-hero { flex-direction: column; padding: 28px 0 0; }
+  .hero-content { padding: 0 12px; }
+  .hero-photo {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 90%;
+    height: 220px;
+    margin-top: 16px;
+    border-radius: 45% 45% 25px 25px;
+  }
+  #packageCards { --bs-gutter-y: 5rem; }
+}
+@keyframes packageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#packageCards > div {
+  animation: packageReveal 650ms ease both;
+}
+
+#packageCards > div:nth-child(2) { animation-delay: 80ms; }
+#packageCards > div:nth-child(3) { animation-delay: 160ms; }
+#packageCards > div:nth-child(4) { animation-delay: 240ms; }
+#packageCards > div:nth-child(5) { animation-delay: 320ms; }
+#packageCards > div:nth-child(6) { animation-delay: 400ms; }
+#packageCards > div:nth-child(7) { animation-delay: 480ms; }
+#packageCards > div:nth-child(8) { animation-delay: 560ms; }
+
+.package-card {
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.package-photo img {
+  transition: transform 500ms ease;
+}
+
+.book-btn {
+  transition: background-color 250ms ease, transform 250ms ease;
+}
+
+@media (hover: hover) {
+  .package-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(86, 98, 28, 0.18);
+  }
+
+  .package-card:hover .package-photo img {
+    transform: scale(1.08);
+  }
+
+  .book-btn:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #packageCards > div {
+    animation: none;
+  }
+
+  .package-card,
+  .package-photo img,
+  .book-btn {
+    transition: none;
+  }
+}
+
+
+/* FOOTER */
+/* FOOTER FIX */
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+}
+
+footer {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 35px 0 15px !important;
+    background: #30391d !important;
+    color: #FFFCCF !important;
+    opacity: 1 !important;
+    box-sizing: border-box;
+}
+
+footer p,
+footer i,
+footer span {
+    color: #FFFCCF !important;
+    text-align: center;
+    opacity: 1 !important;
+}
+
+/* REMOVE EXTRA BOTTOM SPACE */
+
+footer:last-child {
+    margin-bottom: 0 !important;
+}
+
+
+@media(max-width: 1000px) {
+
+    .navbar-brand img {
+        width: 120px;
+        height: 65px;
+    }
+    .top-bar span{
+         font-size: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .navbar-toggler {
+    border: 1px solid #FFFCCF !important;
+    padding: 7px 10px;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23576B30' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+    .nav-book {
+        margin-top: 10px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container d-flex justify-content-between">
+        <span>Elevate tradition with our exquisite Mehendi designs</span>
+        <span><i class="bi bi-telephone"></i> +91 12345 67890</span>
+    </div>
+</div>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid px-lg-5">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="image/Elegant Olive Henna Art Logo (1).png" alt="Henna Art Logo">
+        </a>
+
+        <button class="navbar-toggler shadow-none"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#mainNavbar"
+    aria-controls="mainNavbar"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+</button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link " href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link " href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="designs.html">Designs</a>
+                </li>
+
+                
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle active"
+       href="service.html"
+       id="servicesDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        Services
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+
+
+        <li>
+            <a class="dropdown-item" href="service-areas.html">
+                Service Areas
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item active" href="pricing.html">
+                Pricing
+            </a>
+        </li>
+
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-book ms-lg-3">
+                Book Now <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+ <main class="pricing-page">
+    <section class="pricing-hero">
+      <div class="hero-photo">
+        <img src="image/pricing hero.jpg" alt="Detailed bridal mehndi hands">
+      </div>
+      <div class="container hero-content">
+        <div class="eyebrow">── ❀ &nbsp; OUR PRICING &nbsp; ──</div>
+        <h1>Choose Your <span>Mehndi Package ♡</span></h1>
+        <p>Premium mehndi designs for every celebration,<br>
+          from elegant floral trails to royal bridal artistry.</p>
+        <div class="hero-flourish">─── ❀ ───</div>
+      </div>
+    </section>
+
+    <section class="container package-section" aria-label="Premium mehndi packages">
+      <div class="row g-4" id="packageCards"></div>
+    </section>
+
+  </main>
+  <script src="pricing.js"></script>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        <p class="mt-3" >
+            <i class="bi bi-flower1"></i> HENNA ART
+        </p>
+        <p class="mb-0">
+            Art • Beauty • Tradition
+        </p>
+        <p class="mt-3 mb-0">
+            © <span id="year"></span> Henna Art. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<!-- BOOTSTRAP JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    const packages = [
+  ["Royal Bridal", 2499, "Hands + Legs", "Up to 4 hours"],
+  ["Mughal Royale", 2199, "Palace motifs", "Up to 3 hours"],
+  ["Lotus Heritage", 1999, "Detailed lotus motifs", "Up to 3 hours"],
+  ["Arabic Elegance", 1499, "Floral trails", "Up to 2 hours"],
+  ["Peacock Luxe", 1799, "Peacock motifs", "Up to 3 hours"],
+  ["Mandala Queen", 1499, "Full palm mandalas", "Up to 2 hours"],
+  ["Jewelled Hathphool", 1299, "Jewellery patterns", "Up to 2 hours"],
+  ["Imperial Signature", 2999, "Custom bridal motifs", "Up to 5 hours"]
+];
+
+document.getElementById("packageCards").innerHTML =
+  packages.map(([name, price, detail, duration], i) => {
+    const number = String(i + 1).padStart(2, "0");
+    return `
+      <div class="col-12 col-md-6 col-lg-3">
+        <article class="package-card ${i === 1 ? "popular" : ""}">
+          ${i === 1 ? '<span class="ribbon">♛ Most Popular</span>' : ""}
+          <div class="package-photo">
+            <img src="image/design-${number}.jpg" alt="${name} mehndi">
+          </div>
+          <h2>${name}</h2>
+          <p>Premium Mehndi Design</p>
+          <div class="package-price">₹${price.toLocaleString("en-IN")}</div>
+          <ul>
+            <li>Intricate design</li>
+            <li>${detail}</li>
+            <li>${duration}</li>
+          </ul>
+          <a class="book-btn"
+   href="booking.html?design=${encodeURIComponent(name)}">
+  Book Now →
+</a>
+        </article>
+      </div>`;
+  }).join("");
+</script>
+</body>
+</html>
