@@ -1498,7 +1498,9 @@ function showBookPage(index) {
         (index + mehndiBookData.length) % mehndiBookData.length;
 
     const design = mehndiBookData[currentBookPage];
-
+    bookDots.querySelectorAll("button").forEach((dot, i) => {
+    dot.classList.toggle("active", i === currentBookPage);
+});
     document.getElementById("bookImage").src = design.image;
     document.getElementById("bookImage").alt = design.title + " Mehndi Design";
 
